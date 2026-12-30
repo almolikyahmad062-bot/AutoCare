@@ -1,0 +1,1 @@
+</div><footer class="app-footer"><span>AutoCare · نظام إدارة مركز صيانة السيارات</span><span>نسخة تعليمية قابلة للتطوير</span></footer></main></div><script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script><script src="assets/js/app.js"></script></body></html>
